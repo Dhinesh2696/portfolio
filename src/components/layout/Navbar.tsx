@@ -44,7 +44,7 @@ export default function Navbar() {
         style={{ opacity: borderOpacity }}
         className="absolute bottom-0 left-0 right-0 h-px bg-black/10 dark:bg-white/10"
       />
-      <nav className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <nav className="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
         <motion.button
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
@@ -104,7 +104,7 @@ export default function Navbar() {
         animate={{ height: menuOpen ? "auto" : 0 }}
         className="md:hidden overflow-hidden border-b border-black/10 dark:border-white/10 bg-white dark:bg-[#0d0d14]"
       >
-        <ul className="flex flex-col px-6 py-4 gap-4">
+        <ul className="flex flex-col px-5 sm:px-8 py-4 gap-4">
           {links.map((link) => (
             <li key={link}>
               <button onClick={() => scrollTo(link)} className="text-sm font-medium text-gray-600 dark:text-slate-400 hover:text-gray-900 dark:hover:text-white transition-colors">
